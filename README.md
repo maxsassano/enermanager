@@ -1,6 +1,9 @@
 # ⚡ EnerManager
 
 **Gestione cantieri, impianti e manutenzioni per piccole aziende di elettricisti.**
+<p align="center">
+  <img src="screen/enermanager-banner.png" alt="EnerManager" width="100%">
+</p>
 
 App desktop Windows, leggera e completa. Funziona **offline**: tutti i dati restano sul tuo PC in un database locale. Niente cloud, niente abbonamenti mensili.
 
